@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-24T01:28:28.003Z",
+  "updatedAt": "2026-12-01T04:25:26.873Z",
   "channelHandle": "@OzleyASMR",
   "channelId": "UC_ARaeDGHVLAqi6whEWQRTg",
   "choices": [
@@ -11,7 +11,12 @@
     {
       "label": "Doing Your Makeup for Sleep",
       "type": "video",
-      "value": "_VmNBTWY3Eg"
+      "value": "YvtABt3P8jQ"
+    },
+    {
+      "label": "Deep Ear Whispers for Sleep",
+      "type": "video",
+      "value": "C_W_keSkIzs"
     },
     {
       "label": "Personal Attention for Sleep",
@@ -32,11 +37,6 @@
       "label": "Gentle Face Attention",
       "type": "video",
       "value": "hZHDJqLF05g"
-    },
-    {
-      "label": "Softly Singing You to Sleep",
-      "type": "video",
-      "value": "LrxdXooBpLc"
     }
   ]
 }
