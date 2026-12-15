@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T03:20:03.909Z",
+  "updatedAt": "2026-12-15T11:09:55.985Z",
   "channelHandle": "@OzleyASMR",
   "channelId": "UC_ARaeDGHVLAqi6whEWQRTg",
   "choices": [
@@ -14,7 +14,12 @@
       "value": "YvtABt3P8jQ"
     },
     {
-      "label": "Gente Face Attention",
+      "label": "Hypnotizing You to Sleep",
+      "type": "video",
+      "value": "7Cr7mRSwzhg"
+    },
+    {
+      "label": "Gentle Face Attention",
       "type": "video",
       "value": "MUT8Sl4Ze14"
     },
@@ -32,11 +37,6 @@
       "label": "Shhh, It's Okay",
       "type": "video",
       "value": "BileJQMfVsU"
-    },
-    {
-      "label": "Deep Ear Attention",
-      "type": "video",
-      "value": "qqXk8N-LWSw"
     }
   ]
 }
