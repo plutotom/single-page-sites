@@ -1,0 +1,249 @@
+/* Reformed-specific styles. Base tokens/classes come from component-playground/theme.css */
+
+.reformed-hub-card {
+  border: 1px solid var(--cp-line-strong);
+  border-radius: 1.35rem;
+  background: rgba(255, 255, 255, 0.035);
+  box-shadow: var(--cp-shadow);
+  transition:
+    border-color 140ms ease,
+    background-color 140ms ease,
+    transform 140ms ease;
+}
+
+.reformed-hub-card:hover {
+  border-color: color-mix(in srgb, var(--cp-accent) 55%, #fff);
+  background: color-mix(in srgb, var(--cp-accent-soft) 42%, transparent);
+  transform: translateY(-1px);
+}
+
+.reformed-checkin-scroll {
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--cp-accent) 40%, transparent) transparent;
+}
+
+/* Phone shell must be viewport-capped so the form body can scroll. */
+.component-playground-theme:has(.reformed-checkin-scroll) .component-playground-phone {
+  min-height: 0;
+  height: 100%;
+  max-height: 100%;
+}
+
+.reformed-checkin-section {
+  animation: component-playground-page-in 220ms ease-out;
+}
+
+.reformed-intensity-row {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  align-items: end;
+  gap: 0.28rem;
+}
+
+.reformed-intensity-step {
+  border: 1px solid var(--cp-line-strong);
+  border-radius: 10px;
+  height: var(--rp-step-height, 2.2rem);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--cp-muted-soft);
+  font-size: 0.68rem;
+  font-weight: 800;
+  transition:
+    border-color 120ms ease,
+    background-color 120ms ease,
+    color 120ms ease,
+    transform 120ms ease;
+}
+
+.reformed-intensity-step-active {
+  border-color: color-mix(in srgb, var(--cp-accent) 68%, #fff);
+  background: color-mix(in srgb, var(--cp-accent-soft) 58%, transparent);
+  color: var(--cp-accent-strong);
+}
+
+.reformed-intensity-step:active {
+  transform: translateY(1px);
+}
+
+.reformed-stance-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.45rem;
+}
+
+.reformed-stance-chip {
+  border: 1px solid var(--cp-line-strong);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--cp-cream);
+  min-height: 2.65rem;
+  padding: 0.45rem 0.65rem;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  text-align: left;
+  transition:
+    border-color 120ms ease,
+    background-color 120ms ease,
+    color 120ms ease;
+}
+
+.reformed-stance-chip-active {
+  border-color: color-mix(in srgb, var(--cp-accent) 70%, #fff);
+  background: color-mix(in srgb, var(--cp-accent-soft) 62%, transparent);
+  color: var(--cp-accent-strong);
+}
+
+.reformed-timer {
+  font-variant-numeric: tabular-nums;
+}
+
+.reformed-timer-hot {
+  color: #e8a090;
+}
+
+.reformed-log-button {
+  width: 100%;
+  border: 0;
+  border-radius: 999px;
+  min-height: 3.35rem;
+  background: var(--cp-accent-strong);
+  color: var(--cp-bg-deep);
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  box-shadow:
+    0 16px 34px rgba(0, 0, 0, 0.22),
+    0 0 30px var(--cp-accent-soft);
+  transition:
+    opacity 140ms ease,
+    transform 140ms ease;
+}
+
+.reformed-log-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.reformed-log-button:not(:disabled):active {
+  transform: scale(0.985);
+}
+
+.reformed-done-card {
+  border: 1px solid color-mix(in srgb, var(--cp-accent) 48%, #fff);
+  border-radius: 1.5rem;
+  background: color-mix(in srgb, var(--cp-accent-soft) 55%, transparent);
+  padding: 1.35rem 1.15rem;
+}
+
+.reformed-ternary {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.reformed-ternary-pad {
+  position: relative;
+  aspect-ratio: 1.12 / 1;
+  width: 100%;
+  touch-action: none;
+  user-select: none;
+  border: 1px solid var(--cp-line-strong);
+  border-radius: 1.35rem;
+  background:
+    radial-gradient(circle at 50% 18%, var(--cp-accent-soft), transparent 42%),
+    rgba(255, 255, 255, 0.03);
+  overflow: hidden;
+  cursor: crosshair;
+}
+
+.reformed-ternary-pad-active {
+  border-color: color-mix(in srgb, var(--cp-accent) 55%, #fff);
+}
+
+.reformed-ternary-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.reformed-ternary-face {
+  fill: color-mix(in srgb, var(--cp-accent-soft) 35%, transparent);
+  stroke: color-mix(in srgb, var(--cp-accent) 55%, #fff);
+  stroke-width: 1.4;
+}
+
+.reformed-ternary-grid {
+  stroke: rgba(255, 255, 255, 0.08);
+  stroke-width: 0.9;
+}
+
+.reformed-ternary-label {
+  position: absolute;
+  z-index: 1;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--cp-muted);
+  pointer-events: none;
+}
+
+.reformed-ternary-label-body {
+  top: 3%;
+  left: 50%;
+  transform: translateX(-50%);
+  color: var(--cp-accent-strong);
+}
+
+.reformed-ternary-label-feeling {
+  left: 6%;
+  bottom: 5%;
+}
+
+.reformed-ternary-label-pull {
+  right: 6%;
+  bottom: 5%;
+}
+
+.reformed-ternary-knob {
+  position: absolute;
+  z-index: 2;
+  width: 1.35rem;
+  height: 1.35rem;
+  border-radius: 999px;
+  border: 2px solid var(--cp-cream);
+  background: color-mix(in srgb, var(--cp-accent) 55%, #fff);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+  transform: translate(-50%, -50%) scale(0.86);
+  opacity: 0.55;
+  pointer-events: none;
+  transition:
+    opacity 140ms ease,
+    transform 140ms ease,
+    background-color 140ms ease;
+}
+
+.reformed-ternary-knob-on {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+  background: var(--cp-accent-strong);
+}
+
+.reformed-ternary-readout {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.4rem;
+  text-align: center;
+  color: var(--cp-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.reformed-ternary-readout strong {
+  color: var(--cp-accent-strong);
+  font-weight: 800;
+}

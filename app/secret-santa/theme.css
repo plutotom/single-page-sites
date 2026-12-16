@@ -1,0 +1,193 @@
+/* Secret Santa — theme adapted from spotify-wrapped-poc (warm charcoal, ivory, pine sage, berry, gold) */
+.secret-santa-theme {
+  --ss-bg: #1c1c1c;
+  --ss-bg-deep: #161616;
+  --ss-card: #2d2d2d;
+  --ss-card-raised: #353535;
+  --ss-line: rgba(242, 240, 228, 0.09);
+  --ss-line-strong: rgba(242, 240, 228, 0.16);
+  --ss-text: #f2f0e4;
+  --ss-muted: #a6a49b;
+  --ss-muted-soft: #7e7c74;
+  --ss-accent: #93b1a6;
+  --ss-accent-strong: #b4d0c5;
+  --ss-accent-soft: rgba(147, 177, 166, 0.22);
+  --ss-accent-on: #16211d;
+  --ss-berry: #d49a9a;
+  --ss-berry-soft: rgba(212, 154, 154, 0.16);
+  --ss-gold: #d4c48a;
+  --ss-gold-soft: rgba(212, 196, 138, 0.18);
+  --ss-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+
+  min-height: 100vh;
+  background: #141414;
+  color: var(--ss-text);
+  font-family: var(--font-secret-santa), ui-sans-serif, system-ui, sans-serif;
+}
+
+.secret-santa-theme ::selection {
+  background: var(--ss-accent);
+  color: var(--ss-accent-on);
+}
+
+.ss-phone {
+  min-height: 100svh;
+  background:
+    radial-gradient(circle at 90% 8%, var(--ss-accent-soft), transparent 14rem),
+    radial-gradient(circle at 12% 92%, var(--ss-gold-soft), transparent 14rem),
+    linear-gradient(180deg, var(--ss-bg) 0%, var(--ss-bg-deep) 100%);
+  box-shadow: 0 0 0 1px var(--ss-line);
+}
+
+.ss-card {
+  border: 1px solid var(--ss-line);
+  border-radius: 26px;
+  background: var(--ss-card);
+  box-shadow: var(--ss-shadow);
+}
+
+.ss-tile {
+  border: 1px solid var(--ss-line);
+  border-radius: 18px;
+  background: var(--ss-card-raised);
+}
+
+.ss-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border: 1px solid var(--ss-line-strong);
+  border-radius: 999px;
+  background: var(--ss-card-raised);
+  color: var(--ss-text);
+  padding: 0.32rem 0.68rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.ss-chip-accent {
+  border-color: transparent;
+  background: var(--ss-accent-soft);
+  color: var(--ss-accent-strong);
+}
+
+.ss-chip-gold {
+  border-color: transparent;
+  background: var(--ss-gold-soft);
+  color: var(--ss-gold);
+}
+
+.ss-chip-berry {
+  border-color: transparent;
+  background: var(--ss-berry-soft);
+  color: var(--ss-berry);
+}
+
+.ss-pill-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  border-radius: 999px;
+  background: var(--ss-accent);
+  color: var(--ss-accent-on);
+  font-weight: 700;
+  padding: 0.7rem 1.25rem;
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.28);
+  transition: transform 140ms ease, background-color 140ms ease, opacity 140ms ease;
+}
+
+.ss-pill-button:hover:not(:disabled) {
+  background: var(--ss-accent-strong);
+  transform: translateY(-1px);
+}
+
+.ss-pill-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.ss-secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  border: 1px solid var(--ss-line-strong);
+  border-radius: 999px;
+  background: var(--ss-card-raised);
+  color: var(--ss-text);
+  font-weight: 600;
+  padding: 0.55rem 1rem;
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+
+.ss-secondary-button:hover:not(:disabled) {
+  border-color: var(--ss-accent);
+}
+
+.ss-input {
+  width: 100%;
+  border: 1px solid var(--ss-line-strong);
+  border-radius: 14px;
+  background: var(--ss-bg-deep);
+  color: var(--ss-text);
+  padding: 0.68rem 0.85rem;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.ss-input::placeholder {
+  color: var(--ss-muted-soft);
+}
+
+.ss-input:focus {
+  border-color: var(--ss-accent);
+  box-shadow: 0 0 0 3px var(--ss-accent-soft);
+}
+
+.ss-bar-track {
+  height: 0.45rem;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgba(242, 240, 228, 0.08);
+}
+
+.ss-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--ss-accent);
+  transition: width 260ms ease;
+}
+
+.ss-reveal-card {
+  border: 1px solid color-mix(in srgb, var(--ss-accent) 45%, transparent);
+  border-radius: 26px;
+  background:
+    radial-gradient(circle at 85% 15%, var(--ss-accent-soft), transparent 55%),
+    var(--ss-card);
+  box-shadow: var(--ss-shadow);
+}
+
+.ss-slide-in {
+  animation: ss-slide-in 240ms ease-out;
+}
+
+@keyframes ss-slide-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (min-width: 480px) {
+  .ss-phone {
+    min-height: min(880px, 100svh);
+  }
+}
