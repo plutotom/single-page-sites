@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:09:55.985Z",
+  "updatedAt": "2026-12-21T21:56:08.671Z",
   "channelHandle": "@OzleyASMR",
   "channelId": "UC_ARaeDGHVLAqi6whEWQRTg",
   "choices": [
@@ -12,6 +12,16 @@
       "label": "Doing Your Makeup for Sleep",
       "type": "video",
       "value": "YvtABt3P8jQ"
+    },
+    {
+      "label": "Deep Ear Whispers for Sleep",
+      "type": "video",
+      "value": "vXRMfPlVyfM"
+    },
+    {
+      "label": "Pampering You to Sleep",
+      "type": "video",
+      "value": "Q5i8dDzfAEk"
     },
     {
       "label": "Hypnotizing You to Sleep",
@@ -27,16 +37,6 @@
       "label": "Deep Ear Whispers for Sleep",
       "type": "video",
       "value": "C_W_keSkIzs"
-    },
-    {
-      "label": "Personal Attention for Sleep",
-      "type": "video",
-      "value": "EJziGpUOdIs"
-    },
-    {
-      "label": "Shhh, It's Okay",
-      "type": "video",
-      "value": "BileJQMfVsU"
     }
   ]
 }
